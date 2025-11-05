@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Holiday Mini-Sessions Glasgow | Photography</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="nav-container">
+                <h1>Scottish Holiday Photos</h1>
+                <ul class="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#packages">Packages</a></li>
+                    <li><a href="#booking">Book Now</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h2>Holiday Mini-Sessions in Glasgow</h2>
+                <p>Capture your magical moments this holiday season with professional photography</p>
+                <a href="#booking" class="cta-button">Book Your Session</a>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <h2>About Your Photographer</h2>
+                <p>With over 10 years of experience capturing life's most precious moments, I specialize in creating beautiful, authentic photographs that tell your story. My holiday mini-sessions are designed to provide you with professional quality images in a relaxed, fun atmosphere right here in Glasgow.</p>
+                <div class="highlights">
+                    <div class="highlight">
+                        <h3>📸 Professional Quality</h3>
+                        <p>High-end equipment and editing expertise</p>
+                    </div>
+                    <div class="highlight">
+                        <h3>❄️ Holiday Magic</h3>
+                        <p>Seasonal props and festive backdrops available</p>
+                    </div>
+                    <div class="highlight">
+                        <h3>⏰ Quick & Easy</h3>
+                        <p>30-minute sessions perfect for busy families</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="packages" class="packages">
+            <div class="container">
+                <h2>Holiday Mini-Session Packages</h2>
+                <div class="package-cards">
+                    <div class="package-card">
+                        <h3>Basic Package</h3>
+                        <h4>£125</h4>
+                        <ul>
+                            <li>30-minute photo session</li>
+                            <li>5 professionally edited digital images</li>
+                            <li>Online gallery delivery</li>
+                            <li>1 outfit change</li>
+                        </ul>
+                        <button class="book-button" data-package="Basic">Select This Package</button>
+                    </div>
+                    <div class="package-card featured">
+                        <h3>Premium Package</h3>
+                        <h4>£175</h4>
+                        <ul>
+                            <li>30-minute photo session</li>
+                            <li>10 professionally edited digital images</li>
+                            <li>Online gallery delivery</li>
+                            <li>Multiple outfit changes</li>
+                            <li>2-3 holiday props/backdrops</li>
+                            <li>Print credit for 8x10 print</li>
+                        </ul>
+                        <button class="book-button" data-package="Premium">Select This Package</button>
+                    </div>
+                    <div class="package-card">
+                        <h3>Deluxe Package</h3>
+                        <h4>£250</h4>
+                        <ul>
+                            <li>30-minute photo session</li>
+                            <li>15 professionally edited digital images</li>
+                            <li>Online gallery delivery</li>
+                            <li>Multiple outfit changes</li>
+                            <li>Full holiday prop selection</li>
+                            <li>Print credit for 2 prints up to 11x14</li>
+                            <li>Christmas card design service</li>
+                        </ul>
+                        <button class="book-button" data-package="Deluxe">Select This Package</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="booking" class="booking">
+            <div class="container">
+                <h2>Book Your Holiday Mini-Session</h2>
+                <form id="booking-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="package">Package *</label>
+                            <select id="package" name="package" required>
+                                <option value="">Select a package</option>
+                                <option value="Basic">Basic Package - £125</option>
+                                <option value="Premium">Premium Package - £175</option>
+                                <option value="Deluxe">Deluxe Package - £250</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="date">Preferred Date *</label>
+                            <input type="date" id="date" name="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="time">Preferred Time *</label>
+                            <select id="time" name="time" required>
+                                <option value="">Select a time</option>
+                                <option value="10:00">10:00 AM</option>
+                                <option value="10:30">10:30 AM</option>
+                                <option value="11:00">11:00 AM</option>
+                                <option value="11:30">11:30 AM</option>
+                                <option value="12:00">12:00 PM</option>
+                                <option value="12:30">12:30 PM</option>
+                                <option value="13:00">1:00 PM</option>
+                                <option value="13:30">1:30 PM</option>
+                                <option value="14:00">2:00 PM</option>
+                                <option value="14:30">2:30 PM</option>
+                                <option value="15:00">3:00 PM</option>
+                                <option value="15:30">3:30 PM</option>
+                                <option value="16:00">4:00 PM</option>
+                                <option value="16:30">4:30 PM</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="group-size">Group Size *</label>
+                        <select id="group-size" name="groupSize" required>
+                            <option value="">Select group size</option>
+                            <option value="1">1 person</option>
+                            <option value="2">2 people</option>
+                            <option value="3">3 people</option>
+                            <option value="4">4 people</option>
+                            <option value="5">5 people</option>
+                            <option value="6+">6+ people</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="special-requests">Special Requests</label>
+                        <textarea id="special-requests" name="specialRequests" rows="4" placeholder="Let me know about any special requirements, outfit choices, or specific shots you'd like..."></textarea>
+                    </div>
+
+                    <div class="form-group checkbox-group">
+                        <input type="checkbox" id="agreement" name="agreement" required>
+                        <label for="agreement">I understand that a 50% deposit is required to confirm booking and that cancellation policies apply. *</label>
+                    </div>
+
+                    <button type="submit" class="submit-button">Submit Booking Request</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Scottish Holiday Photos. Professional photography services in Glasgow.</p>
+            <div class="contact-info">
+                <p>Email: hello@scottishholidayphotos.com | Phone: 0141 123 4567</p>
+                <p>Glasgow Studio Location: 123 Hope Street, Glasgow G2 6LL</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
